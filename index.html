@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Decoration & Transform</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    p { margin: 12px 0; font-size: 18px; }
+
+    /* ===== TEXT-DECORATION ===== */
+    /* shorthand: line style color thickness */
+    .td1 { text-decoration: underline; }
+    .td2 { text-decoration: line-through; }
+    .td3 { text-decoration: overline; }
+    .td4 { text-decoration: underline wavy #e74c3c; }
+    .td5 { text-decoration: underline dashed #3498db 3px; }
+    .td6 { text-decoration: line-through #e74c3c 2px; }
+    .td7 { text-decoration: none; }  /* removes link underline */
+
+    /* ===== TEXT-TRANSFORM ===== */
+    .tt1 { text-transform: uppercase; }
+    .tt2 { text-transform: lowercase; }
+    .tt3 { text-transform: capitalize; }
+    .tt4 { text-transform: none; }   /* default */
+  </style>
+</head>
+<body>
+
+  <h2>Text Decoration</h2>
+  <p class="td1">1. underline</p>
+  <p class="td2">2. line-through</p>
+  <p class="td3">3. overline</p>
+  <p class="td4">4. underline wavy red</p>
+  <p class="td5">5. underline dashed blue 3px</p>
+  <p class="td6">6. line-through red 2px</p>
+  <p>7. <a href="#" class="td7">link with no underline</a></p>
+
+  <h2 style="margin-top:30px;">Text Transform</h2>
+  <p class="tt1">8. uppercase — all caps</p>
+  <p class="tt2">9. LOWERCASE — ALL SMALL</p>
+  <p class="tt3">10. capitalize each word</p>
+  <p class="tt4">11. none — AS IS, unchanged</p>
+
+</body>
+</html>
